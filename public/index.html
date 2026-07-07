@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warhex Arena Plus</title>
+  <meta name="theme-color" content="#0b1023" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="bg-space"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-orb orb-a"></div>
+  <div class="bg-orb orb-b"></div>
+  <div class="bg-orb orb-c"></div>
+  <div class="bg-noise"></div>
+  <div class="particles-layer"></div>
+
+  <main class="shell">
+    <header class="topbar glass panel-outline">
+      <div class="topbar-copy">
+        <div class="brand-row">
+          <span class="brand-pill">⚔ WARHEX ARENA PLUS</span>
+          <span class="live-dot"></span>
+          <span class="muted" id="heroBadge">Live Multiplayer</span>
+        </div>
+        <h1 id="heroTitle">منصة ألعاب متعددة بتصميم احترافي ونظام اجتماعي واقتصادي متكامل</h1>
+        <p class="muted hero-copy" id="heroCopy">دخول حديث، بروفايل غني، غرف واقعية، مشاهدة مباشرة، متجر، بطولات، تصنيف عالمي، ومؤثرات صوتية حماسية.</p>
+      </div>
+      <div id="profileMini" class="profile-mini hidden"></div>
+    </header>
+
+    <section id="authRoot"></section>
+
+    <section id="appSection" class="hidden">
+      <div id="statsRoot"></div>
+      <div id="tabsRoot"></div>
+      <div id="contentRoot"></div>
+    </section>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card glass panel-outline">
+      <div class="modal-head">
+        <h3 id="modalTitle"></h3>
+        <button id="modalClose" class="btn btn-ghost">✕</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div id="toastStack" class="toast-stack"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="games/chess.js"></script>
+  <script src="games/ludo.js"></script>
+  <script src="games/jackaroo.js"></script>
+  <script src="games/warhex.js"></script>
+  <script src="games/connect4.js"></script>
+  <script src="/webrtc.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
